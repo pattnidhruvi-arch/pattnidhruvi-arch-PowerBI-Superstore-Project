@@ -3,7 +3,7 @@
 # ✦ NEXORA — SALES INTELLIGENCE & PERFORMANCE ANALYTICS
 ### *“Turn Data Into Smart Business Decisions”*
 
-![01 NEXORA Main Banner](https://unsplash.com)
+![NEXORA Project Banner](Nexora%20Banner)
 
 **Power BI Practical Report 1** | **Original Project Design**  
 Created by **Dhruvi Pattni** • **Red & White Skill Education**
@@ -36,45 +36,52 @@ Created by **Dhruvi Pattni** • **Red & White Skill Education**
 
 ## 🎨 03. Complete Visual Experience (7 Project Views)
 
-### 🖼️ 1. Executive Sales Dashboard Overview
+### 🖼️ 1. NEXORA Project Overview Banner
+*The complete visual summary of the NEXORA dashboard, KPIs, and Power BI workflow.*
+
+![NEXORA Main Banner](Nexora%20Banner)
+
+---
+
+### 📊 2. Executive Sales Overview
 *High-level view featuring 4 KPI cards (`$733.2K` Total Sales, `$93.4K` Total Profit, `12.9K` Quantity, `12.0%` Avg Discount) alongside core category and regional summaries.*
 
-![02 Executive Sales Dashboard](https://unsplash.com)
+![Sales Overview](01_sales_overview.png)
 
 ---
 
-### 📈 2. Monthly Sales Trend & Revenue Growth
-*Tracks month-over-month revenue performance across the year to spot seasonal peaks and growth momentum.*
+### 📑 3. Detailed Sales Data View
+*Comprehensive view of sales records, order breakdowns, and filtered dataset metrics.*
 
-![03 Monthly Sales Trend](https://unsplash.com)
-
----
-
-### 🗺️ 3. Regional Performance & Profitability
-*Compares profit contribution across **West (32.1%)**, **East (29.4%)**, **Central (25.3%)**, and **South (12.9%)** regions.*
-
-![04 Regional Performance](https://unsplash.com)
+![Detailed Sales Data](02_detailed_sales_data.png)
 
 ---
 
-### 📦 4. Product Category & Top Performing Items
-*Breaks down sales across **Technology (36.4%)**, **Furniture (32.3%)**, and **Office Supplies (31.3%)**, highlighting top-selling products.*
+### 🗺️ 4. Regional Summary & Performance
+*Compares revenue and profit distribution across **West**, **East**, **Central**, and **South** regions.*
 
-![05 Product Category Analysis](https://unsplash.com)
+![Regional Summary](03_regional_summary.png)
 
 ---
 
-### 💰 5. Profit & Granular Order Records (Page 2)
+### 📈 5. Deep-Dive Regional Insights
+*Analyzes regional profitability trends and performance patterns across key territories.*
+
+![Regional Insights](04_regional_insights.png)
+
+---
+
+### 📦 6. Product Category & Top Performing Items
+*Breaks down sales across **Technology**, **Furniture**, and **Office Supplies**, highlighting top-selling products.*
+
+![Product Insights](Product%20Insights.jpg)
+
+---
+
+### 💰 7. Granular Order-Level Records (Page 2)
 *Order-level table displaying Order ID, Order Date, Region, Category, Sales, and Profit for deep-dive auditing.*
 
-![06 Detailed Order Records](https://unsplash.com)
-
----
-
-### 📱 6. Interactive Slicers & Mobile-Ready Analytics
-*Responsive analytical layout designed for quick filtering by Region and Category across devices.*
-
-![07 Interactive Analytics Preview](https://unsplash.com)
+![Detailed Record](Detailed%20Record.jpg)
 
 ---
 
