@@ -3,7 +3,7 @@
 # ✦ NEXORA — SALES INTELLIGENCE & PERFORMANCE ANALYTICS
 ### *“Turn Data Into Smart Business Decisions”*
 
-[અહીં તમારો 1st Main Project Overview ફોટો Drag & Drop કરો]
+![01 NEXORA Main Banner](https://unsplash.com)
 
 **Power BI Practical Report 1** | **Original Project Design**  
 Created by **Dhruvi Pattni** • **Red & White Skill Education**
@@ -36,52 +36,45 @@ Created by **Dhruvi Pattni** • **Red & White Skill Education**
 
 ## 🎨 03. Complete Visual Experience (7 Project Views)
 
-### 🖼️ 1. Main Project Overview & Highlights
-*The complete visual summary of the NEXORA dashboard, KPIs, and workflow.*
-
-[અહીં તમારો 1st Main Project Overview ફોટો Drag & Drop કરો]
-
----
-
-### 📈 2. Executive Sales Dashboard
+### 🖼️ 1. Executive Sales Dashboard Overview
 *High-level view featuring 4 KPI cards (`$733.2K` Total Sales, `$93.4K` Total Profit, `12.9K` Quantity, `12.0%` Avg Discount) alongside core category and regional summaries.*
 
-[અહીં તમારો 2nd Executive Sales Dashboard ફોટો Drag & Drop કરો]
+![02 Executive Sales Dashboard](https://unsplash.com)
 
 ---
 
-### 📅 3. Monthly Sales Trend Analysis
-*Tracks month-over-month revenue performance across the year to spot seasonal peaks and growth patterns.*
+### 📈 2. Monthly Sales Trend & Revenue Growth
+*Tracks month-over-month revenue performance across the year to spot seasonal peaks and growth momentum.*
 
-[અહીં તમારો 3rd Monthly Sales Trend ફોટો Drag & Drop કરો]
+![03 Monthly Sales Trend](https://unsplash.com)
 
 ---
 
-### 🗺️ 4. Regional Performance & Profitability
+### 🗺️ 3. Regional Performance & Profitability
 *Compares profit contribution across **West (32.1%)**, **East (29.4%)**, **Central (25.3%)**, and **South (12.9%)** regions.*
 
-[અહીં તમારો 4th Regional Performance ફોટો Drag & Drop કરો]
+![04 Regional Performance](https://unsplash.com)
 
 ---
 
-### 📦 5. Product Category & Top Products Analysis
-*Breaks down sales across **Technology (36.4%)**, **Furniture (32.3%)**, and **Office Supplies (31.3%)**, plus top-performing items.*
+### 📦 4. Product Category & Top Performing Items
+*Breaks down sales across **Technology (36.4%)**, **Furniture (32.3%)**, and **Office Supplies (31.3%)**, highlighting top-selling products.*
 
-[અહીં તમારો 5th Product Category ફોટો Drag & Drop કરો]
-
----
-
-### 💰 6. Profit & Detailed Order Records (Page 2)
-*Granular order-level table displaying Order ID, Order Date, Region, Category, Sales, and Profit for deep-dive auditing.*
-
-[અહીં તમારો 6th Profit & Detailed Records ફોટો Drag & Drop કરો]
+![05 Product Category Analysis](https://unsplash.com)
 
 ---
 
-### 📱 7. Mobile Dashboard Preview
-*Responsive mobile layout optimized for quick executive viewing on smartphones.*
+### 💰 5. Profit & Granular Order Records (Page 2)
+*Order-level table displaying Order ID, Order Date, Region, Category, Sales, and Profit for deep-dive auditing.*
 
-[અહીં તમારો 7th Mobile Dashboard Preview ફોટો Drag & Drop કરો]
+![06 Detailed Order Records](https://unsplash.com)
+
+---
+
+### 📱 6. Interactive Slicers & Mobile-Ready Analytics
+*Responsive analytical layout designed for quick filtering by Region and Category across devices.*
+
+![07 Interactive Analytics Preview](https://unsplash.com)
 
 ---
 
@@ -111,7 +104,19 @@ RAW SUPERSTORE DATA ➔ DATA IMPORT ➔ POWER QUERY CLEANING ➔ DATA MODEL ➔ 
 
 ---
 
-## 💻 07. How to Run This Project
+## ✅ 07. PR 1 Assignment Checklist
+- [x] Connect to Superstore dataset
+- [x] Explore Power Query Editor & complete transformations
+- [x] Create 4 KPI Cards (`Sales`, `Profit`, `Quantity`, `Avg Discount`)
+- [x] Create 2 Bar Charts (`Sales by Category`, `Profit by Region`)
+- [x] Add 2 Interactive Slicers (`Region`, `Category`) & Filter Pane
+- [x] Design 2 Report Pages (`Executive Dashboard` & `Detailed Records`)
+- [x] Apply cohesive dark-blue & gold visual theme
+- [x] Upload project `.pbix` file and documentation to GitHub
+
+---
+
+## 💻 08. How to Run This Project
 1. Install **Microsoft Power BI Desktop**.
 2. Clone or download this repository to your computer.
 3. Open `Superstore_Project.pbix`.
@@ -120,7 +125,7 @@ RAW SUPERSTORE DATA ➔ DATA IMPORT ➔ POWER QUERY CLEANING ➔ DATA MODEL ➔ 
 
 ---
 
-## 👩‍💻 08. Project Author
+## 👩‍💻 09. Project Author
 * **Name:** Dhruvi Pattni
 * **Domain:** Power BI | Data Analytics | Business Intelligence
 * **Institute:** Red & White Skill Education
