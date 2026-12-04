@@ -100,7 +100,7 @@ The dashboard features four primary KPI cards positioned at the top of the repor
 - **Cross-Filtering:** Customized visual interactions across 3+ visual pairs to enable dynamic highlighting and filtering.
 
 ---
-
+<img width="1415" height="995" alt="02_detailed_sales_data" src="https://github.com/user-attachments/assets/dfc62492-30bd-46e6-9e05-dd69c49ac7c8" />
 ## 🏗️ 09. Project Architecture
 ```text
 NEXORA-SALES-INTELLIGENCE/
@@ -121,4 +121,5 @@ NEXORA-SALES-INTELLIGENCE/
 │
 ├── Superstore_Project.pbix
 │
+<img width="1902" height="1011" alt="image" src="https://github.com/user-attachments/assets/ce424f6e-23f7-4bd1-9abb-4af355f84351" /><img width="1902" height="1011" alt="image" src="https://github.com/user-attachments/assets/ce424f6e-23f7-4bd1-9abb-4af355f84351" />
 └── README.md
