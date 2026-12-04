@@ -45,7 +45,8 @@ This project uses Microsoft Power BI to explore sales performance, profitability
 *Figure 3: Geographical distribution and regional profitability matrix.*
 
 ### Visual 04 — Product Insights
-> ![Product Insights](Screenshots/04_product_insights.png)
+> ![Product Insights](Screenshots/04_product_insights.png)6. 05_regional_summary.png
+
 *Figure 4: Product category breakdowns and top-performing sub-categories.*
 
 ### Visual 05 — Detailed Order Records
